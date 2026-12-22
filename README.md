@@ -1,1 +1,0 @@
-# KirtasiyeOtomasyonu-2
